@@ -1,6 +1,5 @@
 # EXPERIMENT 6: AI-Assisted Programming and Debugging
 
-# DATE : 26-11-2026
 # REG NO : 212225040306
 
 ## 1. AIM
